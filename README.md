@@ -71,3 +71,16 @@ The first two checks guide the conversation with the owner. I would verify the c
 **IT asset allocation.** The captured view covers 567 assets and 91 employees. Monitors (203), accessories (194) and laptops or workstations (128) account for 525 of the 567 assets. The unit ranking also surfaces 69 assets with a blank unit, a practical starting point for an inventory reconciliation.
 
 **Cybersecurity training compliance.** This separate report breaks down expired, never-taken, incomplete and unsigned requirements by VP area and course. The course selectors let a coordinator narrow the review to one requirement before following up.
+
+
+## Excel sales dashboard · Forecasting and trend analysis
+
+I built this dashboard to answer three questions during a monthly sales review. Are we on pace to hit target? Does the movement in sales value match the movement in pieces? Which product families explain the change?
+
+| Dashboard view | How I use it |
+|---|---|
+| Forecast to target | Compare actual sales with the target pace, calculate the daily sales needed over the remaining days, and compare that requirement with the projected month-end result. |
+| Quantity analysis | Review sales and returns in pieces alongside sales value. Rank products and families to see whether the leaders by volume are also the leaders by value. |
+| Product momentum | Compare the same number of elapsed days in two months. Read each family’s growth or decline alongside its sales share to distinguish a large percentage swing in a small family from a shift that matters to the overall business. |
+
+![Three anonymized Excel dashboard previews showing the forecast, quantity analysis and product momentum views](sales-analytics.svg)
