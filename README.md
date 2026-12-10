@@ -47,3 +47,27 @@ I organized operational records into related tables, used INDEX/MATCH and VLOOKU
 **Power BI and Excel** for reporting models, Power Query transformations, Power Pivot and KPI design. **SQL Server and ERP reporting** for operational analysis and reconciliation. **Google Sheets** for shared trackers and workflow automation.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/mohsin-usmani-665b4552/)
+
+
+## How I investigate a change in retail performance
+
+**Interview walkthrough · Flower shop dashboard**
+
+If the owner asks why a strong sales month did not translate into stronger profit, I start with the monthly sales chart to locate the change. I check the period behind the headline cards before comparing revenue, units and net profit.
+
+| Question | What I check | What it tells the owner |
+|---|---|---|
+| Did sales rise because more units sold? | Compare units and revenue for the same two periods. Divide revenue by units sold when units are above zero. | Separates a volume change from a change in average revenue per unit. |
+| Did the product mix shift? | Compare each product’s share of sales across those periods. | Identifies which products contributed more of the sales value. |
+| Why did profit move differently? | Calculate net margin for each period as net profit divided by revenue. Then check product costs, discounts and operating expenses in the supporting records. | Distinguishes an observed margin change from a proposed explanation that still needs evidence. |
+
+The first two checks guide the conversation with the owner. I would verify the cost and discount records before recommending a pricing change.
+
+
+## Asset management dashboard and related reporting
+
+![Power BI screenshots of IT asset allocation and mandatory cybersecurity training](operations-reports.svg)
+
+**IT asset allocation.** The captured view covers 567 assets and 91 employees. Monitors (203), accessories (194) and laptops or workstations (128) account for 525 of the 567 assets. The unit ranking also surfaces 69 assets with a blank unit, a practical starting point for an inventory reconciliation.
+
+**Cybersecurity training compliance.** This separate report breaks down expired, never-taken, incomplete and unsigned requirements by VP area and course. The course selectors let a coordinator narrow the review to one requirement before following up.
